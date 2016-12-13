@@ -1,4 +1,4 @@
 - [[Home]]
 - [[Archivematica]]  
 - [[DuraCloud]]
-    - [[Embed Streaming Media]]
+    - [[Streaming Media]]
