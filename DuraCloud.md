@@ -2,7 +2,7 @@
 * [DuraCloud](https://ohio5.duracloud.org)
 * [DuraCloud Management Console](https://manage.duracloud.org)
 * Duracloud Sync Tool - https://wiki.duraspace.org/display/duraclouddoc/DuraCloud+Sync+Tool
-* Duracloud Retrieval Tool - https://wiki.duraspace.org/display/DURACLOUDDOC/DuraCloud+Retrieval+Tool
+* Duracloud Retrieval Tool - https://wiki.duraspace.org/display/DURACLOUDDOC/DuraCloud+Retrieval+Tool  
 
   
 
@@ -10,7 +10,7 @@
 1. Go to https://manage.duracloud.org
 2. Login with your Duracloud username and password
 3. Click on Manage Users and Roles
-4. In the Add Users panel, enter the user's email address in the Email field and click **Invite**
+4. In the Add Users panel, enter the user's email address in the Email field and click **Invite**  
 
   
 
