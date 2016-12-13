@@ -1,4 +1,4 @@
-![Five Colleges of Ohio](http://www.ohio5.org/web/sites/all/themes/bootstrap_subtheme/logo.png) # The Five Colleges of Ohio
+![Five Colleges of Ohio](http://www.ohio5.org/web/sites/all/themes/bootstrap_subtheme/logo_with_text.png) 
 
 The Five Colleges of Ohio are exploring ways they can work together on preserving the digital objects being generated at their institutions by both the faculty and the libraries.
 
