@@ -8,7 +8,12 @@
 
   
 
-## Create a DuraCloud Account
+## Managing User Accounts
+
+Each college agreed that we would have one administrator but could also assign others access to the system with the "User" privilege. All administrators can create, delete, and update accounts using the [DuraCloud Management Console](https://manage.duracloud.org).
+
+To create an account,
+
 1. Go to https://manage.duracloud.org
 2. Login with your Duracloud username and password
 3. Click on Manage Users and Roles
