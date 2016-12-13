@@ -39,5 +39,6 @@ The first time you open the application, you will be guided through a series of 
 
 
 ## Ways to Stay Informed
-DuraCloud Google Group - https://groups.google.com/forum/#!forum/duracloud-users
-DuraCloud Documentation Wiki - https://wiki.duraspace.org/display/DURACLOUD/DuraCloud
+
+- DuraCloud Google Group - https://groups.google.com/forum/#!forum/duracloud-users  
+- DuraCloud Documentation Wiki - https://wiki.duraspace.org/display/DURACLOUD/DuraCloud
