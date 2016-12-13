@@ -11,3 +11,6 @@
 3. Click on Manage Users and Roles
 4. In the Add Users panel, enter the user's email address in the Email field and click **Invite**
 
+
+## Getting Content into DuraCloud via the Sync Tool
+Docs - https://wiki.duraspace.org/display/DURACLOUDDOC/DuraCloud+Sync+Tool
