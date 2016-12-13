@@ -4,5 +4,7 @@ In DuraCloud, streaming can be enabled at the space level. If there are video or
 
 To enable streaming in a space, click on that space and then click the **On** button in the streaming field.
 
+_Guidelines for embedding video/audio into a website coming soon._
+
 
 
