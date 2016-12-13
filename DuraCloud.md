@@ -16,3 +16,9 @@
 
 ## Getting Content into DuraCloud via the Sync Tool
 Docs - https://wiki.duraspace.org/display/DURACLOUDDOC/DuraCloud+Sync+Tool
+
+
+
+## Ways to Stay Informed
+DuraCloud Google Group  
+DuraCloud Documentation Wiki
