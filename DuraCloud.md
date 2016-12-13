@@ -35,6 +35,9 @@ The first time you open the application, you will be guided through a series of 
 
 
 ## Getting Help
+
+Support for DuraCloud is provided by DuraSpace.
+
 - For help, email support@duracloud.org or submit a ticket directly at https://duraspace.zendesk.com/hc/en-us/requests/new
 - Technical support is available from DuraSpace 9-5pm ET Monday through Friday.
 
