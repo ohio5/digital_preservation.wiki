@@ -23,7 +23,7 @@ To create an account,
 4. In the Add Users panel, enter the user's email address in the Email field and click **Invite**  
 
 
-## Upload Content to DuraCloud using the Sync Tool
+## Uploading Content to DuraCloud using the Sync Tool
 
 The DuraCloud Sync Tool is a browser-based application that you install locally on your own computer. Full documentation is available at https://wiki.duraspace.org/display/duraclouddoc/DuraCloud+Sync+Tool.
 
@@ -38,7 +38,7 @@ The first time you open the application, you will be guided through a series of 
 
 
 
-## Ways to Stay Informed
+## Staying Informed
 
 - DuraCloud Google Group - https://groups.google.com/forum/#!forum/duracloud-users  
 - DuraCloud Documentation Wiki - https://wiki.duraspace.org/display/DURACLOUD/DuraCloud
