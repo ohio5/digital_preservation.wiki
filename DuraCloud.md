@@ -2,7 +2,7 @@
 
 ## DuraCloud Tools
 
-There are four main tools that comprise DuraCloud workflows.
+There are four main tools that comprise the DuraCloud system.
 
 * [DuraCloud](https://ohio5.duracloud.org) - The main DuraCloud application which allows administrators to manage their content.
 * [DuraCloud Management Console](https://manage.duracloud.org) - Used to create and manage user accounts.
