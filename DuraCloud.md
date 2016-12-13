@@ -27,7 +27,7 @@ To create an account,
 
 The DuraCloud Sync Tool is a browser-based application that you install locally on your own computer. Full documentation is available at https://wiki.duraspace.org/display/duraclouddoc/DuraCloud+Sync+Tool.
 
-First, download the Sync Tool at https://wiki.duraspace.org/display/DURACLOUD/DuraCloud+Downloads
+The Sync Tool can be downloaded from https://wiki.duraspace.org/display/DURACLOUD/DuraCloud+Downloads
 
 The first time you open the application, you will be guided through a series of prompts and forms to set it up. You may want to consider using the 'Optimize Automatically' option during the setup process to optimize performance based on your computer's power and your local network bandwidth.
 
