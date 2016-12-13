@@ -1,10 +1,13 @@
 > Full DuraCloud documentation available at https://wiki.duraspace.org/display/DURACLOUD/DuraCloud
 
 ## DuraCloud Tools
-* [DuraCloud](https://ohio5.duracloud.org)
-* [DuraCloud Management Console](https://manage.duracloud.org)
-* Duracloud Sync Tool - https://wiki.duraspace.org/display/duraclouddoc/DuraCloud+Sync+Tool
-* Duracloud Retrieval Tool - https://wiki.duraspace.org/display/DURACLOUDDOC/DuraCloud+Retrieval+Tool  
+
+There are four main tools that comprise DuraCloud workflows.
+
+* [DuraCloud](https://ohio5.duracloud.org) - The main DuraCloud application which allows administrators to manage their content.
+* [DuraCloud Management Console](https://manage.duracloud.org) - Used to create and manage user accounts.
+* Duracloud Sync Tool - The sync tool is a separate web application you install locally in order to upload content to DuraCloud on a one-time or continuous basis. Information and installers available at https://wiki.duraspace.org/display/duraclouddoc/DuraCloud+Sync+Tool
+* Duracloud Retrieval Tool - The retrieval tools is another separate web application used to download content from DuraCloud. Information and installers available at https://wiki.duraspace.org/display/DURACLOUDDOC/DuraCloud+Retrieval+Tool  
 
   
 
