@@ -23,6 +23,11 @@ To create an account,
 4. In the Add Users panel, enter the user's email address in the Email field and click **Invite**  
 
 
+## Upload Content to DuraCloud using the Sync Tool
+
+
+
+
 
 ## Ways to Stay Informed
 DuraCloud Google Group  
