@@ -1,1 +1,5 @@
-Welcome to the digital_preservation wiki!
+The Five Colleges of Ohio are exploring ways they can work together on preserving the digital objects being generated at their institutions by both faculty and the libraries.
+
+In October 2015, a task force was formed and charged with exploring the feasibility of adopting a shared digital preservation platform. The task force concluded that while the diversity of the institutions and their collections would prevent them from collaborating on everything, they agreed that there was an opportunity to adopt a shared system for archival storage of digitized library collections and gain some practical hands-on experience with the practice of digital preservation. Full details and recommendations are available in the task force's [report](http://www.ohio5.org/web/content/oh5-digital-preservation-task-force-report-march-2016).
+
+The colleges agreed to adopt a shared DuraCloud instance to serve as the platform for archival storage for these collections. At this point, digital initiatives librarians and archivists are beginning to add content to [[DuraCloud]] and are exploring pre-ingest processing tools such as [[Archivematica]] to serve as a conduit for content going into DuraCloud.
