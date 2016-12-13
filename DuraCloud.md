@@ -1,8 +1,8 @@
 # Tools
-* Duracloud
-* Duracloud Management Console
-* Duracloud Sync Tool
-* Duracloud Retrieval Tool
+* [DuraCloud](https://ohio5.duracloud.org)
+* [DuraCloud Management Console](https://manage.duracloud.org)
+* Duracloud Sync Tool - https://wiki.duraspace.org/display/duraclouddoc/DuraCloud+Sync+Tool
+* Duracloud Retrieval Tool - https://wiki.duraspace.org/display/DURACLOUDDOC/DuraCloud+Retrieval+Tool
 
 
 ## Create a DuraCloud Account
