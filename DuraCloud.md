@@ -10,7 +10,7 @@
 
 ## Managing User Accounts
 
-Each college agreed that we would have one administrator but could also assign others access to the system with the "User" privilege. All administrators can create, delete, and update accounts using the [DuraCloud Management Console](https://manage.duracloud.org).
+Each college has one or two administrators. All administrators can create, delete, and update accounts using the [DuraCloud Management Console](https://manage.duracloud.org). Administrators can assign other users access to specific spaces by assigning the "User" permission.
 
 To create an account,
 
